@@ -26,7 +26,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid #ffffff15;
+  border-bottom: 1px solid #ffffff25;
 }
 
 .navbar h2 {
@@ -34,14 +34,14 @@ body {
 }
 
 .navbar h2 span {
-  color: #648cff;
+  color: #91aaff;
 }
 
 .navbar a {
-  color: white;
+  color: #ffffff;
   text-decoration: none;
   padding: 11px 22px;
-  border: 1px solid #ffffff35;
+  border: 1px solid #ffffff55;
   border-radius: 8px;
 }
 
@@ -55,9 +55,9 @@ body {
 .tag {
   display: inline-block;
   padding: 9px 18px;
-  border: 1px solid #648cff55;
+  border: 1px solid #91aaff88;
   border-radius: 30px;
-  color: #91aaff;
+  color: #c1d0ff;
   font-size: 12px;
   letter-spacing: 2px;
 }
@@ -69,13 +69,13 @@ body {
 }
 
 .hero h1 span {
-  color: #7897ff;
+  color: #9db4ff;
 }
 
 .hero > p {
   max-width: 580px;
   margin: auto;
-  color: #aab5ca;
+  color: #c1cbe0;
   font-size: 17px;
   line-height: 1.8;
 }
@@ -86,7 +86,7 @@ body {
   margin: 40px auto 15px;
   padding: 8px;
   background: #151e33;
-  border: 1px solid #526da9;
+  border: 1px solid #718bc5;
   border-radius: 12px;
   gap: 10px;
 }
@@ -98,47 +98,59 @@ body {
   background: transparent;
   border: none;
   outline: none;
-  color: white;
+  color: #ffffff;
   font-size: 15px;
+}
+
+.search-box input::placeholder {
+  color: #b8c5df;
+  opacity: 1;
 }
 
 .search-box button {
   padding: 14px 27px;
   border: none;
   border-radius: 8px;
-  background: #648cff;
-  color: white;
+  background: #3158c8;
+  color: #ffffff;
   font-weight: bold;
   cursor: pointer;
   transition: 0.3s;
 }
 
 .search-box button:hover {
-  background: #456de0;
+  background: #2447a8;
   transform: translateY(-2px);
 }
 
+.search-box button:focus-visible,
+.navbar a:focus-visible,
+.profile-link:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
 .hint {
-  color: #75839d;
+  color: #b8c5df;
   font-size: 13px;
 }
 
 .message {
   margin: 25px auto;
-  color: #91aaff;
+  color: #c1d0ff;
   font-size: 16px;
 }
 
 .error {
-  color: #ff7777;
+  color: #ff9999;
 }
 
 .profile-card {
   width: min(90%, 430px);
   margin: 35px auto 0;
   padding: 35px 25px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(130, 152, 255, 0.3);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(150, 170, 255, 0.45);
   border-radius: 20px;
   backdrop-filter: blur(15px);
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
@@ -148,7 +160,7 @@ body {
 
 .profile-card:hover {
   transform: translateY(-7px);
-  border-color: #718cff;
+  border-color: #91aaff;
   box-shadow: 0 20px 45px rgba(100, 127, 255, 0.2);
 }
 
@@ -156,7 +168,7 @@ body {
   width: 115px;
   height: 115px;
   border-radius: 50%;
-  border: 4px solid #718cff;
+  border: 4px solid #91aaff;
   object-fit: cover;
   margin-bottom: 20px;
 }
@@ -167,12 +179,12 @@ body {
 }
 
 .username {
-  color: #8298ff;
+  color: #b3c4ff;
   margin-bottom: 15px;
 }
 
 .bio {
-  color: #b5bdd5;
+  color: #d0d8eb;
   line-height: 1.7;
   margin-bottom: 25px;
 }
@@ -182,8 +194,8 @@ body {
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
   padding: 20px 0;
-  border-top: 1px solid #ffffff20;
-  border-bottom: 1px solid #ffffff20;
+  border-top: 1px solid #ffffff35;
+  border-bottom: 1px solid #ffffff35;
 }
 
 .stats div {
@@ -194,11 +206,11 @@ body {
 
 .stats strong {
   font-size: 22px;
-  color: #91aaff;
+  color: #c1d0ff;
 }
 
 .stats span {
-  color: #aab5ca;
+  color: #c1cbe0;
   font-size: 12px;
 }
 
@@ -206,22 +218,22 @@ body {
   display: inline-block;
   margin-top: 25px;
   padding: 13px 22px;
-  background: #648cff;
-  color: white;
+  background: #3158c8;
+  color: #ffffff;
   text-decoration: none;
   border-radius: 8px;
   transition: 0.3s;
 }
 
 .profile-link:hover {
-  background: #456de0;
+  background: #2447a8;
 }
 
 footer {
   padding: 25px;
   text-align: center;
-  border-top: 1px solid #ffffff15;
-  color: #8995aa;
+  border-top: 1px solid #ffffff25;
+  color: #b8c5df;
   font-size: 13px;
 }
 
@@ -230,6 +242,7 @@ footer {
     opacity: 0;
     transform: translateY(15px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);

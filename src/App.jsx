@@ -165,8 +165,11 @@ function App() {
               src={user.avatar_url}
               alt={`${user.login} avatar`}
               className="avatar"
-            />
-
+              loading="lazy"
+              decoding="async"
+              width="120"
+              height="120"
+             />
             <h2>{user.name || user.login}</h2>
 
             <p className="username">
